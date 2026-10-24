@@ -93,7 +93,6 @@ export default function Projects() {
         </div>
       </div>
 
-      {/* Project Detail Sheet */}
       <Sheet open={!!active} onOpenChange={(open) => !open && setActive(null)}>
         <SheetContent
           side="right"
@@ -101,7 +100,6 @@ export default function Projects() {
         >
           {active && (
             <div className="relative">
-              {/* Custom close */}
               <button
                 onClick={() => setActive(null)}
                 className="absolute top-4 right-4 z-20 w-10 h-10 flex items-center justify-center border border-white/15 hover:border-red-500 hover:text-red-500 text-white/80 backdrop-blur-md bg-black/40 transition-colors"
@@ -127,7 +125,6 @@ export default function Projects() {
                 />
               </div>
 
-              {/* Content */}
               <div className="px-6 md:px-10 pb-12 -mt-6 relative z-10">
                 <div className="flex items-center gap-3 mb-4">
                   <span className="h-px w-8 bg-red-600" />

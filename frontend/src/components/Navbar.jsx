@@ -54,7 +54,6 @@ export default function Navbar() {
           Web Signal
         </a>
 
-        {/* Mobile hamburger - Spidey web-line reveal */}
         <button
           className="md:hidden relative w-10 h-10 flex items-center justify-center text-white"
           onClick={() => setOpen(!open)}
@@ -121,7 +120,6 @@ export default function Navbar() {
               }}
             />
 
-            {/* Tiny anchor dots at ends for web-strand feel */}
             <circle cx="4" cy="8" r="1" fill="#dc2626" opacity={open ? 0 : 0.9} style={{ transition: "opacity 0.3s" }} />
             <circle cx="24" cy="8" r="1" fill="#dc2626" opacity={open ? 0 : 0.9} style={{ transition: "opacity 0.3s 0.1s" }} />
             <circle cx="4" cy="20" r="1" fill="#dc2626" opacity={open ? 0 : 0.9} style={{ transition: "opacity 0.3s 0.15s" }} />
@@ -130,7 +128,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile menu with web overlay + staggered link entry */}
       <div
         className={`md:hidden overflow-hidden transition-[max-height] duration-500 ease-out ${
           open ? "max-h-[80vh]" : "max-h-0"
@@ -155,7 +152,6 @@ export default function Navbar() {
               >
                 <span className="mono text-[10px] text-red-500/70 w-6">0{i + 1}.</span>
                 <span className="text-2xl display-font tracking-wider">{link.label.toUpperCase()}</span>
-                {/* Tiny web strand ornament */}
                 <svg
                   width="16"
                   height="16"

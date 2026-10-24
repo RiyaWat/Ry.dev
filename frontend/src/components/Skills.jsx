@@ -35,7 +35,6 @@ export default function Skills() {
         </div>
       </div>
 
-      {/* Marquee */}
       <div className="mt-32 overflow-hidden border-y border-white/5 py-8 bg-black/30">
         <div className="marquee-track flex whitespace-nowrap">
           {[...marqueeWords, ...marqueeWords].map((w, i) => (

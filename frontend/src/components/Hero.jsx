@@ -6,7 +6,6 @@ import { ArrowDown, MousePointer2 } from "lucide-react";
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen w-full overflow-hidden">
-      {/* Spidey cinematic backdrop */}
       <div className="absolute inset-0 hero-glow" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,_rgba(37,99,235,0.10),_transparent_60%)]" />
 
@@ -31,7 +30,6 @@ export default function Hero() {
 
       {/* Foreground text - pointer-events-none so the mask stays draggable */}
       <div className="relative z-20 max-w-[1400px] mx-auto px-6 lg:px-12 pt-24 md:pt-32 pb-10 md:pb-12 min-h-screen flex flex-col justify-between pointer-events-none">
-        {/* Top markers */}
         <div className="flex items-start justify-between text-[10px] mono uppercase tracking-[0.3em] text-white/40">
           <div className="flex flex-col gap-1">
             <span>{personalInfo.coords.lat}</span>
@@ -43,7 +41,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Hero copy */}
         <div className="max-w-4xl mt-[34vh] md:mt-0">
           <div className="flex items-center gap-3 mb-6">
             <span className="h-px w-10 bg-red-600" />
@@ -61,7 +58,6 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* Bottom row */}
         <div className="flex items-end justify-between">
           <a
             href="#about"

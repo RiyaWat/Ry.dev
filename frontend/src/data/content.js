@@ -18,7 +18,6 @@ export const personalInfo = {
   projectsWebbed: 4,
 };
 
-// Only skills Ry has actually used in coursework or in the projects below.
 export const skills = [
   { name: "HTML", category: "Front-end", note: "D277 · every project" },
   { name: "CSS / Tailwind", category: "Front-end", note: "D277 · Visit Taniti · DriveHive" },
