@@ -85,7 +85,7 @@ export const projects = [
     description:
       "An animated, interactive site with a 3D mask you can drag. Spider-themed from the loader to the cursor web, built in React with Tailwind, and deployed as a static site.",
     stack: ["React", "Tailwind CSS", "3D model-viewer"],
-    image: "/projects/portfolio.jpg",
+    image: "/projects/portfolio.png",
     repo: "https://github.com/RiyaWat/Ry.dev",
     live: "https://ryreign.vercel.app",
     color: "#dc2626",
