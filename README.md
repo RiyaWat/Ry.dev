@@ -1,27 +1,26 @@
-# Spider Portfolio 🕷️
+# Ry Reign Portfolio
 
-Hey, I'm Ry Reign, a software engineering student at WGU based in Pompano Beach, FL. This is my personal portfolio: a Spider-Man–themed site with a 3D mask you can drag around, plus the projects I've been building.
+My portfolio site for software engineering and IT opportunities. It includes project details, education, skills, and a contact form. The interactive Spider-Man mask is rendered in 3D.
 
 **Live site:** https://ryreign.vercel.app
 
-I'm looking for IT and software internships, in Florida or remote. If you have a role, a project, or advice, I'd love to hear from you: riyawatkins718@gmail.com · [LinkedIn](https://www.linkedin.com/in/rywat)
+**Contact:** riyawatkins718@gmail.com · [LinkedIn](https://www.linkedin.com/in/rywat)
 
-## What's on it
+## Features
 
-- **Hero** with a 3D Spider-Man mask that auto-spins and rotates when you drag it
-- **Projects:** DriveHive, TruthLens, Visit Taniti, and this site
-- **Training:** my WGU degree and the courses I've cleared
-- **Skills** and a **contact form** that opens your email app with everything filled in
+- Interactive 3D mask that rotates when dragged
+- Project previews and links to live sites and source code
+- Education and technical skills sections
+- Contact form that opens the visitor's email app
 
-## How I built it
+## Tech stack
 
-- React + Tailwind CSS, with shadcn/ui components and lucide icons
-- The mask is rendered with Google's `<model-viewer>`. I compressed the original model from 23.7 MB down to about 354 KB so it loads fast, even on a phone
-- I made the layout work on both phone and desktop, and kept the mask from covering the headline on either
-- No backend: the contact form uses a `mailto:` link, so there's nothing to host or pay for
-- Hosted for free on Vercel, which redeploys every time I push to `main`
+- React and Tailwind CSS
+- shadcn/ui components and Lucide icons
+- Google model-viewer for the 3D mask
+- Vercel for hosting
 
-All the text on the page lives in one file, `frontend/src/data/content.js`, so updating my bio or adding a project is a quick edit.
+Project details, education, skills, and contact information are in `frontend/src/data/content.js`. Page headings and layout are in the components under `frontend/src/components`.
 
 ## Run it yourself
 
