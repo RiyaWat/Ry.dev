@@ -12,7 +12,7 @@ export default function Footer() {
           © 2026 {personalInfo.fullName.toUpperCase()}
         </div>
         <div className="md:text-right mono text-[10px] uppercase tracking-[0.3em] text-white/40">
-          ● Swinging for new builds
+          Software engineering portfolio
         </div>
       </div>
       <p className="max-w-[1400px] mx-auto px-6 lg:px-12 mt-6 text-center mono text-[9px] tracking-[0.15em] text-white/30">

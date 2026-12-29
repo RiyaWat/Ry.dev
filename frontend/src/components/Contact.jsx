@@ -20,23 +20,23 @@ export default function Contact() {
     const subject = form.subject || `Hello from ${form.name}`;
     const body = `${form.message}\n\n— ${form.name} (${form.email})`;
     window.location.href = `mailto:${personalInfo.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    toast.success("Opening your email app. No radioactive spiders were harmed.");
+    toast.success("Opening your email app.");
   };
 
   return (
-    <section id="contact" className="relative py-32 lg:py-44 border-t border-white/5">
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-20">
-          <div className="lg:col-span-5 reveal-up">
+    <section id="contact" className="content-section contact-section">
+      <div className="w-full">
+        <div className="contact-grid">
+          <div className="contact-info">
             <div className="flex items-center gap-3 mb-4">
               <span className="h-px w-10 bg-red-600" />
-              <span className="mono text-[11px] uppercase tracking-[0.3em] text-red-600">05 / Signal</span>
+              <span className="eyebrow">05 / Contact</span>
             </div>
-            <h2 className="display-font text-6xl md:text-7xl lg:text-8xl leading-[0.9] text-white mb-8">
-              Swing into<br />my<br /><span className="text-red-600">inbox.</span>
+            <h2 className="contact-title">
+              Get in touch
             </h2>
             <p className="text-white/55 leading-relaxed max-w-md mb-10">
-              I&rsquo;m hunting for my first internship. Got a role, a project, or advice? Swing into my inbox.
+              I’m open to internship opportunities, projects, and conversations about tech.
             </p>
 
             <div className="space-y-4 text-sm">
@@ -63,7 +63,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <form onSubmit={handleSubmit} className="lg:col-span-7 reveal-up">
+          <form onSubmit={handleSubmit} className="contact-form">
             <div className="grid md:grid-cols-2 gap-5">
               <div>
                 <label className="mono text-[10px] uppercase tracking-[0.3em] text-white/40 mb-2 block">Name *</label>
@@ -71,7 +71,7 @@ export default function Contact() {
                   name="name"
                   value={form.name}
                   onChange={handleChange}
-                  placeholder="Jane Driver"
+                  placeholder="Your name"
                   className="bg-transparent border-x-0 border-t-0 border-b border-white/15 rounded-none px-0 h-12 text-white focus-visible:ring-0 focus-visible:border-red-600"
                 />
               </div>
@@ -82,7 +82,7 @@ export default function Contact() {
                   name="email"
                   value={form.email}
                   onChange={handleChange}
-                  placeholder="jane@studio.com"
+                  placeholder="you@example.com"
                   className="bg-transparent border-x-0 border-t-0 border-b border-white/15 rounded-none px-0 h-12 text-white focus-visible:ring-0 focus-visible:border-red-600"
                 />
               </div>
@@ -102,7 +102,7 @@ export default function Contact() {
                   name="message"
                   value={form.message}
                   onChange={handleChange}
-                  placeholder="Tell me about your build..."
+                  placeholder="Write your message..."
                   rows={5}
                   className="bg-transparent border-x-0 border-t-0 border-b border-white/15 rounded-none px-0 text-white focus-visible:ring-0 focus-visible:border-red-600 resize-none"
                 />

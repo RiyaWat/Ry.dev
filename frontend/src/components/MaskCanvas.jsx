@@ -62,7 +62,7 @@ export default function MaskCanvas({ onReady, onFail }) {
       disable-zoom=""
       disable-pan=""
       disable-tap=""
-      auto-rotate=""
+      auto-rotate={window.matchMedia("(prefers-reduced-motion: reduce)").matches ? undefined : ""}
       auto-rotate-delay="0"
       rotation-per-second="18deg"
       interaction-prompt="none"

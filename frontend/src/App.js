@@ -5,7 +5,7 @@ import { Toaster } from "./components/ui/sonner";
 
 function App() {
   return (
-    <div className="App grain">
+    <div className="App">
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Portfolio />} />
