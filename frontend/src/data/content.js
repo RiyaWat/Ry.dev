@@ -57,7 +57,7 @@ export const projects = [
     description:
       "A browser extension that flags deepfakes and AI-generated content in real time. Right-click any image or selected text to scan it, and a web dashboard checks text, images, links and video and returns a verdict with the reasons behind it. Still in progress: the detection results need more testing before I'd trust them.",
     stack: ["Chrome Extension (MV3)", "JavaScript", "React", "FastAPI", "AI vision models"],
-    image: "/projects/truthlens.jpg",
+    image: "/projects/truthlens.png",
     repo: "https://github.com/RiyaWat/TruthLens",
     live: "https://truth-lens-wine.vercel.app",
     color: "#2563eb",
